@@ -1,0 +1,26 @@
+This is a list of experiments, brief descriptions, and their current best scores compared to manual annotations.
+
+## Experiments
+
+### [Baseline Using EML files](Baseline)
+
+Basic linkipedia entity resolution using the metadata available in the EML files.
+
+|       Date | Key Parameter Values | F-Measure | Precision | Recall |
+|------------|----------------------| ----------|-----------|--------|
+| TBD |  |  |      |   |
+
+
+## Formatting
+
+Use the following as a template:
+
+```markdown
+### {Name of Experiment}(link to writeup wiki page)
+
+{3-4 sentences describing the approach and why it might be useful to try}
+
+|       Date | Key Parameter Values | F-Measure | Precision | Recall |
+|------------|----------------------| ----------|-----------|--------|
+| 2016-05-26 | param: value; param: value | 0.5 | 0.25      | 0.75   |
+```
