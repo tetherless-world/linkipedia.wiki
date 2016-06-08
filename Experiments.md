@@ -3,7 +3,7 @@ This is a list of experiments, brief descriptions, and their current best scores
 ## Experiments
 
 ### [Baseline Using EML files](Baseline)
-```
+```bash
 python dataone_entity_linking_eml.py
 ```
 
@@ -23,6 +23,10 @@ Use the following as a template:
 
 ```markdown
 ### {Name of Experiment}(link to writeup wiki page)
+
+```bash
+python dataone_entity_linking_eml.py
+```
 
 {3-4 sentences describing the approach and why it might be useful to try}
 
