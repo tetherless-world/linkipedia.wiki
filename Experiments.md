@@ -21,10 +21,6 @@ Use the following as a template:
 ```markdown
 ### {Name of Experiment}(link to writeup wiki page)
 
-```bash
-python dataone_entity_linking_eml.py
-```
-
 {3-4 sentences describing the approach and why it might be useful to try}
 
 |       Date | Key Parameter Values | F-Measure | Precision | Recall |
