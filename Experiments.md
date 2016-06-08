@@ -3,8 +3,12 @@ This is a list of experiments, brief descriptions, and their current best scores
 ## Experiments
 
 ### [Baseline Using EML files](Baseline)
+```
+python dataone_entity_linking_eml.py
+```
 
 Basic linkipedia entity resolution using the metadata available in the EML files.
+
 
 |       Date | Key Parameter Values | F-Measure | Precision | Recall |
 |------------|----------------------| ----------|-----------|--------|
