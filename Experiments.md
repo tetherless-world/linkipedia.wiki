@@ -8,7 +8,7 @@ Basic linkipedia entity resolution using the metadata available in the EML files
 
 |       Date | Key Parameter Values | F-Measure | Precision | Recall |
 |------------|----------------------| ----------|-----------|--------|
-| 6/8/2016   | numResult: 20        | 0.208     | 0.176     | 0.255  |
+| 6/8/2016   | topHits: 100         | 0.208     | 0.176     | 0.255  |
 
 
 ## Formatting
