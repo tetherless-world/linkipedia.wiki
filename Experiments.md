@@ -13,7 +13,9 @@ Basic linkipedia entity resolution using the metadata available in the EML files
 | 6/8/2016   | topHits: 100; fields: attributeName, attributeLabel, attributeDescription, unit | 0.208     | 0.176     | 0.255  |
 | 6/8/2016   | topHits: 1; fields: attributeName, attributeLabel, attributeDescription | 0.200     | 0.263     | 0.161  |
 | 6/8/2016   | topHits: 1; fields: attributeName, attributeLabel, attributeDescription, unit | 0.200     | 0.263     | 0.161  |
+| 6/8/2016   | topHits: 1; fields: attributeName, attributeLabel, attributeDescription, entityDescription, unit | 0.183     | 0.237     | 0.149  |
 | 6/8/2016   | topHits: 1; fields: entityName, attributeName, attributeLabel, attributeDescription, unit | 0.173     | 0.248     | 0.133  |
+
 ## Formatting
 
 Use the following as a template:
