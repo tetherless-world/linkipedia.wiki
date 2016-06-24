@@ -19,7 +19,7 @@ Basic linkipedia entity resolution using the metadata available in the EML files
 | 6/8/2016   | topHits: 1; fields: attributeName, attributeLabel, unit; context: entityDescription, attributeDescription | 0.183     | 0.237     | 0.149  |
 | 6/8/2016   | topHits: 1; fields: attributeName, attributeLabel, unit; context: attributeDescription | 0.199     | 0.261     | 0.160  |
 | 6/20/2016   | topHits: 1; fields: attributeName, attributeLabel, attributeDefinition | 0.323     | 0.272    | 0.396  |
-| 6-22 | topHits:1;fields: attributeName, attributeLabel, attributeDefinition###Results for running 500 datasets after adding NER|0.30   |0.3347  |0.2759  |
+| 6/22| topHits:1;Results for running 500 datasets after adding NER|0.30   |0.3347  |0.2759  |
 
 
 Use the following as a template:
