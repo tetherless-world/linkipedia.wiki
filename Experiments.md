@@ -19,13 +19,9 @@ Basic linkipedia entity resolution using the metadata available in the EML files
 | 6/8/2016   | topHits: 1; fields: attributeName, attributeLabel, unit; context: entityDescription, attributeDescription | 0.183     | 0.237     | 0.149  |
 | 6/8/2016   | topHits: 1; fields: attributeName, attributeLabel, unit; context: attributeDescription | 0.199     | 0.261     | 0.160  |
 | 6/20/2016   | topHits: 1; fields: attributeName, attributeLabel, attributeDefinition | 0.323     | 0.272    | 0.396  |
-| 6/22/2016| topHits:1;Results for running 500 datasets after adding NER|0.30   |0.3347  |0.2759  |
-```markdown
-### {First test after NER}(link to writeup wiki page)
+| 6/22/2016| https://github.com/tetherless-world/linkipedia/wiki/2016-6-26-First-test-after-adding-NER After adding NER 500|0.30   |0.3347  |0.2759  |
 
-{3-4 sentences describing the approach and why it might be useful to try}
 
-Use the following as a template:
 
 ```markdown
 ### {Name of Experiment}(link to writeup wiki page)
