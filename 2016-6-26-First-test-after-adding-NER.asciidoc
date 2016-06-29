@@ -23,5 +23,8 @@ private String tokenizer_model_file = "en-token.bin";
 private String pos_model_file = "en-pos-maxent.bin";  
 
 
+The single NER file provide the sample input for your convenient, please test the NER individually before using it for linkipedia. 
+
+
 
 
