@@ -22,6 +22,14 @@ Basic linkipedia entity resolution using the metadata available in the EML files
 | 6/22/2016| https://github.com/tetherless-world/linkipedia/wiki/2016-6-26-First-test-after-adding-NER After adding NER|0.30   |0.3347  |0.2759  |
 
 
+### [Python Ontology Matching](PythonOntologyMatching)
+
+This uses `dataone_ontology_matching.py`, which currently does a cosine similarity between the labels of each source and target class.
+
+|       Date | Key Parameter Values | F-Measure | Precision | Recall |
+|------------|----------------------| ----------|-----------|--------|
+| 7/20/2016  | maxDistance: 0.7 | 0.409     | 0.376     | 0.449  |
+
 
 ```markdown
 ### {Name of Experiment}(link to writeup wiki page)
