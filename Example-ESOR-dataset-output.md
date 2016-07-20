@@ -3,6 +3,7 @@
 ```turtle
 @prefix dcterms: <http://purl.org/dc/terms/>.
 @prefix dcat: <http://www.w3.org/ns/dcat#>.
+@prefix oa: <http://www.w3.org/ns/oa#>.
 @prefix dataset: <https://cn.dataone.org/cn/v2/object/>.
 @prefix ecso: <http://purl.dataone.org/odo/ECSO_>.
 
