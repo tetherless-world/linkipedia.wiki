@@ -36,8 +36,8 @@ In order to get the owl files for each of the package_id, we need to provide the
                     - Path to the csv file in which the mappings are going to be saved     
 	**OUTPUT:** csv file with the mappings     
 3.	Evaluate.java is the file that returns the precision, recall and f-score values. “theSimilarity” variable allows    us to filter out those mappings whose values are below a particular number.     
-       **INPUT:** - csv file obtained from 2.            
-       ** OUTPUT:** - precision, recall and f-score values     
+       **INPUT:** - csv file obtained from 2.                 
+       **OUTPUT:** - precision, recall and f-score values     
 
 
 
