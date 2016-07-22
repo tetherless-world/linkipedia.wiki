@@ -28,15 +28,15 @@ In order to get the owl files for each of the package_id, we need to provide the
 
 # Using AML
 
-1)	AML can be imported easily as a maven project in Eclipse.
-2)	MyLinkipediaMatcher.java is the file that needs to be run for matching the ontologies. 
+1.	AML can be imported easily as a maven project in Eclipse.
+2.	MyLinkipediaMatcher.java is the file that needs to be run for matching the ontologies. 
         **INPUT:** - Path to merged.owl  file in the “targetPath” variable
-               - Path to the folder that contains source ontologies in “sourcefolder” variable
-               - Path to the csv file in which the mappings are going to be saved
+                    - Path to the folder that contains source ontologies in “sourcefolder” variable
+                    - Path to the csv file in which the mappings are going to be saved
 	**OUTPUT:** csv file with the mappings
-3)	Evaluate.java is the file that returns the precision, recall and f-score values. “theSimilarity” variable allows    us to filter out those mappings whose values are below a particular number.
-        **INPUT:** csv file obtained from 2)
-       ** OUTPUT:** precision, recall and fscore values
+3.	Evaluate.java is the file that returns the precision, recall and f-score values. “theSimilarity” variable allows    us to filter out those mappings whose values are below a particular number.
+       **INPUT:** - csv file obtained from 2)
+       ** OUTPUT:** - precision, recall and fscore values
 
 
 
@@ -50,7 +50,7 @@ In order to get the owl files for each of the package_id, we need to provide the
 6.	Ontologies are passed to property matcher
 7.	LWC is performed on alignments from 5 and 6 
 
-**Improvements that can be made**
+# Improvements that can be made
 
 1.	We can try for different value of threshold and find out the one that gives the best result.
 2.	Currently, the results from all the matchers are given equal weightage when they are being combined. Instead of this, we can combine them in different proportions. Jim’s initial results have shown that cosine similarity produces good results. We could give more weightage to this matcher and check the results.
