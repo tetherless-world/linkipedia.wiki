@@ -31,7 +31,7 @@ This uses `dataone_ontology_matching.py`, which currently does a cosine similari
 | 7/20/2016  | maxDistance: 0.7 | 0.409     | 0.376     | 0.449  |
 
 
-### [AML Ontology Matching]
+### [AML Ontology Matching](AML)
 
 This uses AML to match the source and target ontologies.
 
