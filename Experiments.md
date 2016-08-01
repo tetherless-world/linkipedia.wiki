@@ -29,7 +29,7 @@ This uses `dataone_ontology_matching.py`, which currently does a cosine similari
 |       Date | Key Parameter Values | F-Measure | Precision | Recall |
 |------------|----------------------| ----------|-----------|--------|
 | 7/20/2016  | maxDistance: 0.7 | 0.409     | 0.376     | 0.449  |
-
+| 8/1/2016   | maxDistance: 1; label expansion | 0.361 | 0.492 | 0.416 |
 
 ### [AML Ontology Matching](AML)
 
