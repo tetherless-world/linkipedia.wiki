@@ -31,7 +31,7 @@ This uses `dataone_ontology_matching.py`, which currently does a cosine similari
 | 7/20/2016  | maxDistance: 0.7 | 0.409     | 0.376     | 0.449  |
 | 8/1/2016   | maxDistance: 1; allPredicates, label expansion | 0.416 | 0.361 | 0.492 |
 | 8/1/2016   | maxDistance: 1; allPredicates | 0.415 | 0.360 | 0.490 |
-| 8/1/2016   | maxDistance: 0.76; allPredicates, label expansion | 0.434 | 0.421 0.449  |
+| 8/1/2016   | maxDistance: 0.76; allPredicates, label expansion | 0.434 | 0.421 | 0.449  |
 | 8/1/2016   | maxDistance: 0.76; allPredicates |   0.434 | 0.420 | 0.449 |
 
 ### [AML Ontology Matching](AML)
