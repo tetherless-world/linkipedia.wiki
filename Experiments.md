@@ -42,7 +42,7 @@ This uses AML to match the source and target ontologies.
 
 |       Date |number of dataset | matchers used                          | F-Measure | Precision | Recall |
 |------------|------------------|----------------------------------------| ----------|-----------|--------|
-| 7/22/2016  | 184              | basic string+multiword+property+tf-idf |    0.07   | 0.06      | 0.09   |
+| 7/22/2016  | 184              | basic string, multiword, property, tf-idf |    0.07   | 0.06      | 0.09   |
 
 ```markdown
 ### {Name of Experiment}(link to writeup wiki page)
