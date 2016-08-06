@@ -1,0 +1,22 @@
+# Experiment Description:
+
+Using modified context analysis preprocessing to test whole datasets.
+
+
+# Results:  
+*  Previous test results for whole datasets:
+
+   precision    recall   fmeasure  numResult  minScore  topHits  contentWeight  
+   0.39537      0.20329  0.26468       1.0       1.0      1.0          6.0   
+  
+*  Results after modification:
+
+   precision    recall   fmeasure  numResult  minScore  topHits  contentWeight  
+   0.401202     0.09659  0.157708     1.0      1.0      1.0            6.0   
+
+
+# Improvements that can be made
+
+*  The overall precision has improved a little bit, but recall and fmeasure are compromised. That's because our experiment file leverage all information at dataTable part to query. The query we made is kind of redundant. Ex, query the attribute name, then query it with description.
+*  What we can do is query the attribute name with description only one time.  
+*  The eml dataset is lack of standard, some datasets has entity and entity description. So we can add the entity description into to context in the experiment file to see the results.
